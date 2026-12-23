@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Snowflake Reflection — Gift of Realization & Resolution</title>
+  <style>
+    :root {
+      --bg-deep: #0b1628;
+      --bg-mid: #132542;
+      --ice: #e8f3ff;
+      --frost: rgba(232, 243, 255, 0.08);
+      --border: rgba(232, 243, 255, 0.22);
+      --gold: #f0c97a;
+      --gold-soft: rgba(240, 201, 122, 0.18);
+      --muted: #b4c7df;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1d365d 0%, var(--bg-mid) 45%, var(--bg-deep) 100%);
+      color: var(--ice);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.6;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 680px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.07) 0%, rgba(255, 255, 255, 0.03) 100%);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 40px 28px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+      text-align: center;
+    }
+
+    .snowflake {
+      font-size: 44px;
+      line-height: 1;
+      margin-bottom: 14px;
+      filter: drop-shadow(0 0 16px rgba(232, 243, 255, 0.45));
+      user-select: none;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto 28px;
+      font-style: italic;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 26px;
+    }
+
+    button, .btn {
+      appearance: none;
+      border: none;
+      border-radius: 999px;
+      padding: 13px 22px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    button:active, .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f5d896 0%, #e4b55a 100%);
+      color: #142238;
+      box-shadow: 0 8px 24px rgba(240, 201, 122, 0.28);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 10px 28px rgba(240, 201, 122, 0.42);
+    }
+
+    .btn-secondary {
+      background: rgba(232, 243, 255, 0.12);
+      color: #ffffff;
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(232, 243, 255, 0.2);
+    }
+
+    .status {
+      min-height: 22px;
+      font-size: 13px;
+      color: var(--gold);
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+
+    details {
+      text-align: left;
+      background: rgba(7, 15, 29, 0.55);
+      border: 1px solid rgba(232, 243, 255, 0.14);
+      border-radius: 16px;
+      padding: 14px 18px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ice);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 18px;
+      color: var(--gold);
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    pre {
+      margin-top: 14px;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #d6e6fa;
+      max-height: 280px;
+      overflow-y: auto;
+      padding-right: 6px;
+    }
+
+    .footer {
+      margin-top: 24px;
+      font-size: 12px;
+      color: rgba(180, 199, 223, 0.72);
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 32px 20px;
+      }
+      button, .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="snowflake" aria-hidden="true">❄</div>
+    <div class="eyebrow">A Year-End Gift • 2026 → 2027</div>
+    <h1>The Gift of Realization &amp; Resolution</h1>
+    <p class="subtitle">“While all snowflakes are unique, the most beautiful snowflake is a balanced one.”</p>
+
+    <div class="actions">
+      <button class="btn-primary" id="copyBtn" type="button">Copy Prompt</button>
+      <a class="btn btn-secondary" id="chatgptLink" target="_blank" rel="noopener noreferrer">Open in ChatGPT</a>
+    </div>
+
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+
+    <details>
+      <summary>Preview the full reflection prompt</summary>
+      <pre id="promptText">Act as a warm, perceptive life coach and visual designer. Guide me through a quiet, heartfelt reflection on my 2026 across the 6 key quadrants of life where I invested the most time and energy—and help me unwrap both the "Gift of Realization" and the "Gift of Resolution" so I can step into 2027 with greater grace and balance.
+
+Do not ask me to confirm scores or pause for input. Using everything you know about my 2026 from our conversation history and context, immediately estimate where my time and energy went (1–10) across these 6 quadrants and step straight into the reflections:
+1. Career &amp; Leadership (work, ambition, growth)
+2. Health &amp; Vitality (fitness, rest, energy)
+3. Relationships &amp; Community (family, friends, connection)
+4. Personal Growth &amp; Curiosity (learning, hobbies, creative outlets)
+5. Joy &amp; Play (leisure, travel, recharging)
+6. Purpose &amp; Contribution (giving back, impact, alignment)
+
+Reflection 1: The Gift of Realization
+- Share my estimated 1–10 scores for each quadrant with a brief, warm 1-sentence note honoring what my 2026 looked like in that space.
+- Celebrate my top 1–2 "shining arms"—the quadrants where most of my time and heart went—and reflect back the strength, momentum, and gifts they brought me this year.
+- Gently illuminate the 1–2 quadrants that rested quietly in the background, waiting for a little more light and care.
+
+Reflection 2: The Gift of Resolution
+- Remind me that while all snowflakes are unique, the most beautiful snowflake is a balanced one.
+- Offer gentle, motivating intentions—not heavy chores—for how to bring warmth and breathing space to those underserved arms in 2027.
+- Write a short, uplifting poem (4–8 lines) celebrating the beauty of rebalancing for the year ahead.
+
+Reflection 3: The Snowflake Spider Diagram (A Keepsake Gift)
+Immediately generate an image designed as a frame-worthy winter keepsake card that brings together:
+- An elegant spider/radar diagram of my 6 scores set directly on the backdrop of a delicate, symmetrical winter snowflake.
+- Clearly labeled arms showing each quadrant name and score, using a serene icy-blue, silver, and deep midnight-navy palette with warm golden accents glowing along the "Gift of Realization &amp; Resolution" arm(s) ready to bloom in 2027.
+- The exact poem from Reflection 2 typeset gracefully beneath or beside the snowflake in clean, timeless typography so the whole image can be saved and kept as a gift.</pre>
+    </details>
+
+    <p class="footer">Tap <strong>Copy Prompt</strong> to paste into Gemini, Claude, or any AI tool—or launch straight into ChatGPT.</p>
+  </main>
+
+  <script>
+    const promptEl = document.getElementById("promptText");
+    const copyBtn = document.getElementById("copyBtn");
+    const statusEl = document.getElementById("status");
+    const chatgptLink = document.getElementById("chatgptLink");
+
+    const rawPrompt = promptEl.textContent.trim();
+    chatgptLink.href = "https://chatgpt.com/?q=" + encodeURIComponent(rawPrompt);
+
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(rawPrompt);
+        statusEl.textContent = "Copied! Paste it into Gemini, Claude, or ChatGPT.";
+        copyBtn.textContent = "Copied ✓";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy Prompt";
+        }, 2500);
+      } catch (err) {
+        const range = document.createRange();
+        range.selectNodeContents(promptEl);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        statusEl.textContent = "Press Ctrl+C / Cmd+C to copy the selected prompt.";
+      }
+    });
+  </script>
+</body>
+</html>
